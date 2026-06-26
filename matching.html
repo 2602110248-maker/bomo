@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>돌보미 찾기</title>
+    <link rel="stylesheet" href="bomo.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Dolbomi</h1>
+        <p>다정 다감 돌보미들</p>
+    </header>
+
+    <nav>
+        <a href="index.html">홈</a>
+        <a href="login.html">로그인</a>
+        <a href="signup.html">회원가입</a>
+        <a href="mypage.html">마이페이지</a>
+    </nav>
+
+    <main>
+
+        <h2>보모 찾기</h2>
+
+        <form action="matching_result.php" method="post">
+
+            <label for="region">희망 지역</label>
+            <select id="region" name="region" required>
+                <option value="" selected disabled>지역을 선택하세요.</option>
+                <option value="서울">서울특별시</option>
+                <option value="부산">부산광역시</option>
+                <option value="대구">대구광역시</option>
+                <option value="인천">인천광역시</option>
+                <option value="광주">광주광역시</option>
+                <option value="대전">대전광역시</option>
+                <option value="울산">울산광역시</option>
+                <option value="세종">세종특별자치시</option>
+                <option value="경기">경기도</option>
+                <option value="강원">강원특별자치도</option>
+                <option value="충북">충청북도</option>
+                <option value="충남">충청남도</option>
+                <option value="전북">전북특별자치도</option>
+                <option value="전남">전라남도</option>
+                <option value="경북">경상북도</option>
+                <option value="경남">경상남도</option>
+                <option value="제주">제주특별자치도</option>
+            </select>
+            </select>
+
+            <label for="career">최소 경력</label>
+            <select id="career" name="career">
+                <option value="" selected disabled>경력을 선택하세요.</option>
+                <option>신입</option>
+                <option>1년 이상</option>
+                <option>3년 이상</option>
+                <option>5년 이상</option>
+                <option>10년 이상</option>
+            </select>
+
+            <label for="time">근무 시간</label>
+            <select id="time" name="time">
+                <option value="" selected disabled>근무 시간을 선택하세요.</option>
+                <option>평일</option>
+                <option>주말</option>
+                <option>평일 & 주말</option>
+            </select>
+
+            <label for="gender">희망 성별</label>
+            <select id="gender" name="gender">
+                <option value="" selected disabled>성별을 선택하세요.</option>
+                <option>여성</option>
+                <option>남성</option>
+                <option>상관없음</option>
+            </select>
+
+            <label for="memo">추가 요청사항</label>
+            <textarea id="memo" name="memo" rows="5"></textarea>
+
+            <div class="center">
+                <input type="submit" value="검색하기" class="button">
+            </div>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>2026 폴리텍 AI 융합 소프트웨어과</p>
+    </footer>
+
+</body>
+
+</html>
